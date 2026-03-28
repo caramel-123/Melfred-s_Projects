@@ -1,0 +1,99 @@
+<!-- BUTTONS
+ 1. Transition, hover, shadows
+ 2. Labelling or class
+-->
+
+
+<button class="subscribe">
+  SUBSCRIBE
+</button>
+<button class="join">
+  JOIN
+</button>
+<button class="tweet">
+  Tweet
+</button>
+
+<style>
+  .subscribe {
+    background-color: rgb(191, 8, 8);
+    color: white;
+    border: none;
+    height: 36px;
+    width: 105px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: opacity 0.15s;
+    vertical-align: top;
+  }
+  .subscribe:hover {
+    opacity: 0.6;
+  }
+  .subscribe:active {
+    opacity: 0.3;
+  }
+
+  .join {
+    background-color: white;
+    color: rgb(45, 90, 238);
+    border-color: rgb(45, 90, 238);
+    border-width: 1px;
+    border-style: solid;
+    height: 36px;
+    width: 65px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: background-color 1s,
+      color 1s;
+  }
+  .join:hover {
+    background-color:rgb(45, 90, 238);
+    color: white;
+    border-color: none;
+    transition: background-color 1s,
+      color 1s;
+  }
+  .join:active {
+    opacity: 0.7;
+  }
+
+
+  .tweet {
+    background-color: rgb(45, 90, 238);
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 100px;
+    height: 36px;
+    width: 70px;
+    cursor: pointer;
+    transition: box-shadow 0.15s;
+  }
+  .tweet:hover {
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+  }
+
+</style>
+
+
+
+
+
+
+
+<!-- CSS SYNTAX
+pseudo class   = ex:hover, active extra class connected to the orig
+hover          = applies styles when a user's pointing device
+active         = applies styles when an element is being "activated" by the user
+transition     = 0.15s suggested 
+opacity 
+box-shadow: 0 0 0 black; = horiz, verti, blur color
+rgba(0, 0, 0, 0.15) = red, green, blue, opacity
+
+padding = space between element and its border. 
+padding = prevents content from touching edges of element, when changing text unlike height and width
+CSS Box Model = how much space element takes up in terms of; margin, border, padding
+vertical-align: top; = aligns the element to top of site
+-->
